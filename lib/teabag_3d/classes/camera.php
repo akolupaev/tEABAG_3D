@@ -9,7 +9,13 @@ class Camera {
 	private $fgColor;
 	private $bgColor;
 	private $savePath;
-	
+
+	public function __construct($target = null) {
+		$this->position = new Point(0, 0, 0);
+		if ($target !== null) {
+			$this->target = $target;
+		}
+	}
 
 	/**
 	 * @param unknown_type $fgColor

@@ -11,7 +11,7 @@ class GenericSurfaceCreator {
 	protected $model;
 	protected $peak;
 
-	public function GenericSurfaceCreator($imageMask){
+	public function __construct($imageMask){
 		$this->createSurfare($imageMask);
 
 	}
@@ -47,7 +47,7 @@ class GenericSurfaceCreator {
 
 		}
 
-		// бепрхйюкэмше кхмхх
+		// О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫ О©╫О©╫О©╫О©╫О©╫
 		for ($i=0; $i<$dim_x; $i++)
 		{
 
@@ -63,7 +63,7 @@ class GenericSurfaceCreator {
 			$this->model->links[$dim_y * $i + $first][] = $dim_y * $i + $dim_y - 1;
 		}
 
-		// цнпхгнмрюкэмше кхмхх
+		// О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫ О©╫О©╫О©╫О©╫О©╫
 		for ($j=0; $j<$dim_y; $j++)
 		{
 			$first = 0;
@@ -108,7 +108,7 @@ class SimpleWaveSurfaceCreator extends GenericSurfaceCreator{
 	private $shiftY;
 
 
-	public function SimpleWaveSurfaceCreator($imageMask){
+	public function __construct($imageMask){
 		$this->shiftX = rand(0, 100);
 		$this->shiftY = rand(0, 100);
 		$this->createSurfare($imageMask);
@@ -189,7 +189,7 @@ class StandardShapeSurfaceCreator extends GenericSurfaceCreator {
 
 	private $imageMask;
 
-	public function StandardShapeSurfaceCreator($imageMask){
+	public function __construct($imageMask){
 		$this->imageMask = $imageMask;
 		$this->createSurfare($imageMask);
 

@@ -5,7 +5,7 @@ class Point {
 	public $y;
 	public $z;
 	
-	public function Point($x, $y, $z){
+	public function __construct($x, $y, $z){
 		$this->x = $x;
 		$this->y = $y;
 		$this->z = $z;

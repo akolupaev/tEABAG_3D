@@ -12,7 +12,7 @@ class MaskImage{
 	private $hHalfBorder = 30;
 	private $letterSpacing = 5;//pixels
 
-	public function MaskImage($code, $font){
+	public function __construct($code, $font){
 		$maskcolor= 0; //black
 		
 		//60 - is a magic fontsize, 0 - means no rotation
